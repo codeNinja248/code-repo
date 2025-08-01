@@ -1,2 +1,2 @@
 # code-repo
-A dash oof creativity
+A dash of creativity
